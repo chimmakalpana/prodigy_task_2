@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>Tic-Tac-Toe</h1>
+
+    <!-- Mode: two players, or play against the computer -->
+    <div class="modes">
+      <button id="pvp" class="mode active">2 Players</button>
+      <button id="pvc" class="mode">vs Computer</button>
+    </div>
+
+    <p id="status">Player X's turn</p>
+
+    <!-- 9 cells: data-index tells JavaScript which cell was clicked -->
+    <div class="board" id="board">
+      <button class="cell" data-index="0"></button>
+      <button class="cell" data-index="1"></button>
+      <button class="cell" data-index="2"></button>
+      <button class="cell" data-index="3"></button>
+      <button class="cell" data-index="4"></button>
+      <button class="cell" data-index="5"></button>
+      <button class="cell" data-index="6"></button>
+      <button class="cell" data-index="7"></button>
+      <button class="cell" data-index="8"></button>
+    </div>
+
+    <div class="scores">
+      <span>X: <b id="scoreX">0</b></span>
+      <span>Draws: <b id="scoreD">0</b></span>
+      <span>O: <b id="scoreO">0</b></span>
+    </div>
+
+    <button id="restart" class="restart">New game</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
