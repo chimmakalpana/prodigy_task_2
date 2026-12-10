@@ -16,6 +16,13 @@
       <button id="pvc" class="mode">vs Computer</button>
     </div>
 
+    <!-- Scoreboard: now at the top, big and easy to see -->
+    <div class="scores">
+      <div class="score x-card"><span>Player X</span><b id="scoreX">0</b></div>
+      <div class="score d-card"><span>Draws</span><b id="scoreD">0</b></div>
+      <div class="score o-card"><span>Player O</span><b id="scoreO">0</b></div>
+    </div>
+
     <p id="status">Player X's turn</p>
 
     <!-- 9 cells: data-index tells JavaScript which cell was clicked -->
@@ -31,11 +38,6 @@
       <button class="cell" data-index="8"></button>
     </div>
 
-    <div class="scores">
-      <span>X: <b id="scoreX">0</b></span>
-      <span>Draws: <b id="scoreD">0</b></span>
-      <span>O: <b id="scoreO">0</b></span>
-    </div>
 
     <button id="restart" class="restart">New game</button>
   </main>
